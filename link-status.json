@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-03T06:06:31.740Z",
+  "lastChecked": "2026-12-04T14:15:01.605Z",
   "results": {
     "pocus-atlas": {
       "status": "ok",
@@ -42,8 +42,9 @@
       "statusCode": 200
     },
     "deranged-physiology": {
-      "status": "ok",
-      "statusCode": 202
+      "status": "error",
+      "statusCode": 0,
+      "error": "fetch failed"
     },
     "team-ip": {
       "status": "ok",
